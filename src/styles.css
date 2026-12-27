@@ -110,26 +110,28 @@ body {
 
 /* ── Розділ «Хто є хто» ──────────────────── */
 
-.role-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 14px;
+.role-panel {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  background: #f7faff;
+  border-radius: 18px;
+  padding: 16px 20px;
   margin-top: 12px;
 }
 
-.role-card {
-  text-align: center;
-  background: #f7faff;
-  border-radius: 18px;
-  padding: 16px 12px;
+.role-emoji.big {
+  font-size: 3.2rem;
 }
 
-.role-emoji {
-  font-size: 2.6rem;
+.role-player {
+  margin: 0;
+  font-weight: 700;
+  color: var(--team-blue);
 }
 
-.role-card h3 {
-  margin: 6px 0 2px;
+.role-panel h3 {
+  margin: 2px 0;
 }
 
 .role-metaphor {
@@ -139,10 +141,29 @@ body {
 }
 
 .role-job {
-  margin: 8px 0 0;
-  font-size: 0.95rem;
-  opacity: 0.85;
+  margin: 6px 0 0;
 }
+
+/* ── Токени гравців ─────────────────────── */
+
+.token-clickable {
+  cursor: pointer;
+}
+
+.token-ring {
+  animation: ringPulse 1.2s ease-in-out infinite;
+}
+
+@keyframes ringPulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
 
 /* ── Розділ «Схеми» ──────────────────────── */
 
