@@ -1,0 +1,237 @@
+:root {
+  --team-blue: #2563eb;
+  --gk-yellow: #ffd43b;
+  --grass: #48a95a;
+  --bg: #eef6ff;
+  --card: #ffffff;
+  --ink: #1b2a49;
+  --accent: #f59e0b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 18px;
+  line-height: 1.45;
+}
+
+.app {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 16px 16px 40px;
+}
+
+/* ── Шапка ─────────────────────────────── */
+
+.app-header {
+  text-align: center;
+}
+
+.app-header h1 {
+  margin: 8px 0 4px;
+  font-size: 2.4rem;
+}
+
+.app-header p {
+  margin: 0 0 12px;
+  font-size: 1.15rem;
+  opacity: 0.75;
+}
+
+/* ── Вкладки ────────────────────────────── */
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 8px 0 20px;
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ink);
+  background: #fff;
+  border: 3px solid transparent;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.tab:hover {
+  transform: translateY(-2px);
+}
+
+.tab-active {
+  border-color: var(--team-blue);
+  background: #e7efff;
+}
+
+/* ── Карточка розділу ───────────────────── */
+
+.section-card {
+  background: var(--card);
+  border-radius: 24px;
+  padding: 20px 24px;
+  box-shadow: 0 8px 24px rgb(27 42 73 / 12%);
+}
+
+.intro {
+  font-size: 1.1rem;
+}
+
+.hint {
+  text-align: center;
+  font-size: 1.05rem;
+  background: #f2f8ff;
+  border-radius: 16px;
+  padding: 10px 14px;
+}
+
+/* ── Поле ───────────────────────────────── */
+
+.pitch {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+/* ── Розділ «Хто є хто» ──────────────────── */
+
+.role-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.role-card {
+  text-align: center;
+  background: #f7faff;
+  border-radius: 18px;
+  padding: 16px 12px;
+}
+
+.role-emoji {
+  font-size: 2.6rem;
+}
+
+.role-card h3 {
+  margin: 6px 0 2px;
+}
+
+.role-metaphor {
+  margin: 0;
+  font-weight: 600;
+  color: var(--team-blue);
+}
+
+.role-job {
+  margin: 8px 0 0;
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+/* ── Розділ «Схеми» ──────────────────────── */
+
+.chips,
+.mode-toggle {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.chip,
+.mode {
+  padding: 10px 16px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.chip {
+  background: #e7efff;
+  color: var(--team-blue);
+}
+
+.chip:hover,
+.mode:hover {
+  transform: translateY(-2px);
+}
+
+.chip-active {
+  background: var(--team-blue);
+  color: #fff;
+}
+
+.mode-toggle {
+  margin-bottom: 16px;
+}
+
+.mode-attack {
+  background: #e3f9e7;
+  color: #15803d;
+}
+
+.mode-attack.mode-active {
+  background: #22c55e;
+  color: #fff;
+}
+
+.mode-defense {
+  background: #fdeaea;
+  color: #b91c1c;
+}
+
+.mode-defense.mode-active {
+  background: #ef4444;
+  color: #fff;
+}
+
+/* ── Розділ «Сценарії» ───────────────────── */
+
+.scenario-list {
+  display: grid;
+  gap: 10px;
+}
+
+.scenario-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f7faff;
+  border-radius: 16px;
+  padding: 14px 16px;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.scenario-emoji {
+  font-size: 1.8rem;
+}
+
+/* ── Підвал ─────────────────────────────── */
+
+.app-footer {
+  text-align: center;
+  margin-top: 24px;
+  font-weight: 600;
+  color: var(--team-blue);
+}
