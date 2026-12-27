@@ -14,3 +14,9 @@ See `docs/agents/triage-labels.md`.
 
 Single-context: `GLOSSARY.md` and `docs/adr/` at the repo root.
 See `docs/agents/domain.md`.
+
+## Робочий процес
+
+Розробка йде за процесом «оркестратор + сабагенти»: кожна фіча — план у `docs/plans/`,
+чергу веде `docs/ROADMAP.md`, ролі і брамки якості описано в `docs/WORKFLOW.md`.
+Сабагенти не комітають; коміт — лише після всіх перевірок і одобрення власника.
