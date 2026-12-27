@@ -1,15 +1,22 @@
-import type { ReactNode } from 'react'
-import { PITCH_H, PITCH_W } from './pitchGeometry'
+import type { ReactNode, Ref } from 'react'
+import { PITCH_H, PITCH_W, VIEW_H, VIEW_MIN_X, VIEW_MIN_Y, VIEW_W } from './pitchGeometry'
 import { PlayerToken } from './PlayerToken'
 import type { PitchPlayer } from './PlayerToken'
 
 const STRIPE_W = PITCH_W / 8
 
+interface PitchProps {
+  players: PitchPlayer[]
+  children?: ReactNode
+  svgRef?: Ref<SVGSVGElement>
+}
+
 /** Футбольне поле 6+1 (50 × 30 м): спрощена розмітка + гравці. */
-export function Pitch({ players, children }: { players: PitchPlayer[]; children?: ReactNode }) {
+export function Pitch({ players, children, svgRef }: PitchProps) {
   return (
     <svg
-      viewBox={`-5 -4 ${PITCH_W + 10} ${PITCH_H + 8}`}
+      ref={svgRef}
+      viewBox={`${VIEW_MIN_X} ${VIEW_MIN_Y} ${VIEW_W} ${VIEW_H}`}
       className="pitch"
       role="img"
       aria-label="Футбольне поле"

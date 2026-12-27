@@ -44,3 +44,13 @@ export interface Scenario {
   name: string
   steps: ScenarioStep[]
 }
+
+/** Задача «Знайди вільного»: у кого мʼяч, кого тиснуть і хто — правильна відповідь. */
+export interface PassPuzzle {
+  caption: string
+  success: string
+  ballAt: number
+  correct: number
+  positions: Record<number, Spot>
+  opponents: Record<number, Spot>
+}

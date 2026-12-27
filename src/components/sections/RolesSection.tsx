@@ -15,7 +15,7 @@ export function RolesSection() {
     role: p.role,
     x: p.attack.x,
     y: p.attack.y,
-    selected: p.number === selectedNumber,
+    mark: p.number === selectedNumber ? 'selected' : undefined,
     onSelect: () =>
       setSelectedNumber((prev) => (prev === p.number ? null : p.number)),
   }))
