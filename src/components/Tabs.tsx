@@ -11,6 +11,7 @@ const tabs: { id: TabId; label: string; emoji: string }[] = [
   { id: 'formations', label: ui.tabs.formations, emoji: '📋' },
   { id: 'scenarios', label: ui.tabs.scenarios, emoji: '🎬' },
   { id: 'game', label: ui.tabs.game, emoji: '🎮' },
+  { id: 'coach', label: ui.tabs.coach, emoji: '🧑‍🏫' },
 ]
 
 export function Tabs({ active, onChange }: TabsProps) {

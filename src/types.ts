@@ -2,7 +2,7 @@
 export type RoleId = 'goalkeeper' | 'defender' | 'midfielder' | 'striker'
 
 /** Вкладка сайту. */
-export type TabId = 'roles' | 'formations' | 'scenarios' | 'game'
+export type TabId = 'roles' | 'formations' | 'scenarios' | 'game' | 'coach'
 
 /** Момент володіння мʼячем. */
 export type GameMode = 'attack' | 'defense'
@@ -43,6 +43,13 @@ export interface Scenario {
   emoji: string
   name: string
   steps: ScenarioStep[]
+}
+
+/** Пас у режимі «Побудь тренером»: від кого до кого (номери наших гравців), не координати —
+ *  лінія «їдеться» за гравцем при перетягуванні. */
+export interface PassRef {
+  from: number
+  to: number
 }
 
 /** Задача «Знайди вільного»: у кого мʼяч, кого тиснуть і хто — правильна відповідь. */

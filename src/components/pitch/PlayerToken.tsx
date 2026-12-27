@@ -1,4 +1,4 @@
-import type { PointerEvent as ReactPointerEvent } from 'react'
+import type { MouseEvent as ReactMouseEvent, PointerEvent as ReactPointerEvent } from 'react'
 import type { RoleId } from '../../types'
 import { yToView } from './pitchGeometry'
 
@@ -13,7 +13,7 @@ export interface PitchPlayer {
   y: number
   team?: 'us' | 'them'
   mark?: 'selected' | 'locked' | 'wrong'
-  onSelect?: () => void
+  onSelect?: (e: ReactMouseEvent<SVGGElement>) => void
   onPointerDown?: (e: ReactPointerEvent<SVGGElement>) => void
   noTransition?: boolean
 }

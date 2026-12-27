@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Tabs } from './components/Tabs'
+import { CoachSection } from './components/sections/CoachSection'
 import { FormationsSection } from './components/sections/FormationsSection'
 import { GameSection } from './components/sections/GameSection'
 import { RolesSection } from './components/sections/RolesSection'
@@ -24,6 +25,7 @@ export default function App() {
         {tab === 'formations' && <FormationsSection />}
         {tab === 'scenarios' && <ScenariosSection />}
         {tab === 'game' && <GameSection />}
+        {tab === 'coach' && <CoachSection />}
       </main>
 
       <footer className="app-footer">
