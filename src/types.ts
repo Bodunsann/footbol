@@ -27,3 +27,20 @@ export interface Formation {
   label: string
   players: FormationPlayer[]
 }
+
+/** Один крок сценарію: знімок позицій усіх гравців, мʼяч і лінія пасу. */
+export interface ScenarioStep {
+  caption: string
+  ball: Spot
+  positions: Record<number, Spot>
+  opponents?: Record<number, Spot>
+  pass?: { from: Spot; to: Spot }
+}
+
+/** Сценарій — анімована покрокова історія переміщень гравців. */
+export interface Scenario {
+  id: string
+  emoji: string
+  name: string
+  steps: ScenarioStep[]
+}

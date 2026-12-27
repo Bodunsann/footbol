@@ -23,7 +23,16 @@ export const ui = {
   rolesIntro: 'Це наша команда у схемі 2-3-1. Тапни на будь-якого гравця — і він розкаже про себе!',
   rolesPrompt: '👆 Тапни на будь-якого гравця, щоб познайомитися!',
   rolesPlayer: 'Гравець',
-  soonScenarios: 'Скоро тут зʼявляться анімовані історії: мʼяч рухається крок за кроком 🚧',
+
+  scenarioStep: 'Крок',
+  scenarioOf: 'з',
+
+  controls: {
+    restart: '⏮ Спочатку',
+    next: '▶️ Далі',
+    auto: '⏩ Автопрогін',
+  },
+
   soonGame: 'Скоро: склади схему сам і знайди вільного для пасу ⭐',
 } as const
 
@@ -74,9 +83,3 @@ export const formationTexts: Record<string, { name: string; hint: string }> = {
   },
 }
 
-/** Назви сценаріїв для заготовки розділу «Сценарії». */
-export const scenarioTitles = [
-  { emoji: '🧤', name: 'Розіграш від воротаря' },
-  { emoji: '⚡', name: 'Контратака' },
-  { emoji: '🏃', name: 'Флангова атака' },
-] as const

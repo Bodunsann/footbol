@@ -43,11 +43,11 @@ export function Pitch({ players, children }: { players: PitchPlayer[]; children?
       <circle cx="16" cy={PITCH_H / 2} r="0.6" fill="#fff" opacity="0.9" />
       <circle cx={PITCH_W - 16} cy={PITCH_H / 2} r="0.6" fill="#fff" opacity="0.9" />
 
-      {children}
-
       {players.map((p) => (
         <PlayerToken key={`${p.team ?? 'us'}-${p.number}`} player={p} />
       ))}
+
+      {children}
     </svg>
   )
 }

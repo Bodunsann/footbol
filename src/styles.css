@@ -228,24 +228,50 @@ body {
 
 /* ── Розділ «Сценарії» ───────────────────── */
 
-.scenario-list {
-  display: grid;
-  gap: 10px;
+.scenario-caption {
+  text-align: center;
+  margin: 14px 0 10px;
 }
 
-.scenario-item {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  background: #f7faff;
-  border-radius: 16px;
-  padding: 14px 16px;
-  font-size: 1.15rem;
+.scenario-step {
+  margin: 0;
+  font-weight: 700;
+  color: var(--team-blue);
+}
+
+.scenario-text {
+  margin: 4px 0 0;
+  font-size: 1.2rem;
   font-weight: 600;
 }
 
-.scenario-emoji {
-  font-size: 1.8rem;
+.scenario-controls {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.control {
+  padding: 10px 16px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 999px;
+  background: #e7efff;
+  color: var(--team-blue);
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.control:hover {
+  transform: translateY(-2px);
+}
+
+.control:disabled {
+  opacity: 0.45;
+  cursor: default;
+  transform: none;
 }
 
 /* ── Підвал ─────────────────────────────── */
