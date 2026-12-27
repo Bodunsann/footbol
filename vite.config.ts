@@ -1,8 +1,8 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// base: repo name for GitHub Pages (https://bodunsann.github.io/footbol/)
+// base '/': Vercel serve site from root
 export default defineConfig({
-  base: '/footbol/',
+  base: '/',
   plugins: [react()],
 })
